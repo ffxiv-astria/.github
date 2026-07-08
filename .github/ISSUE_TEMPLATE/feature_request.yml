@@ -1,0 +1,56 @@
+name: Feature request
+description: Propose an improvement for an Astria project.
+title: "[Feature]: "
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for sharing an idea.
+
+        Strong feature requests describe the user problem, the intended outcome, and any constraints or trade-offs.
+  - type: input
+    id: project
+    attributes:
+      label: Target project
+      description: Which Astria repository or product area should this apply to?
+      placeholder: e.g. web services, WeChat Mini Program, official website
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem statement
+      description: What user or developer problem are you trying to solve?
+      placeholder: Describe the gap, friction, or unmet need.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: What would you like to happen?
+      placeholder: Describe the feature, behavior, or API you want to see.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Share any workarounds or competing ideas you evaluated.
+      placeholder: Describe alternative approaches or why current options are insufficient.
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Add mockups, references, edge cases, or implementation notes if available.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Pre-flight checklist
+      options:
+        - label: I searched for existing issues and discussions before opening this request.
+          required: true
+        - label: This request is scoped to a concrete user or developer need.
+          required: true
